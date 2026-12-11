@@ -2,7 +2,7 @@
 
 [![Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.17632%2Fxxxxxxxxxx.1-blue)](https://doi.org/10.17632/xxxxxxxxxx.1)
 
-This repository contains the experimental code and vocabulary models for evaluating the performance of three subword tokenization approaches—**Byte-Pair Encoding (BPE)**, **Unigram Language Model**, and **Syllabic-based BPE**—on Indonesian cardiovascular medical texts. The evaluation is conducted from two perspectives: language modeling effectiveness using a **GPT-based Mini-LLM** and token boundary alignment with Indonesian morphological and phonological rules.
+This repository contains the experimental code and vocabulary models for evaluating the performance of three subword tokenization approaches **Byte-Pair Encoding (BPE)**, **Unigram Language Model**, and **Syllabic-based BPE** on Indonesian cardiovascular medical texts. The evaluation is conducted from two perspectives: language modeling effectiveness using a **GPT-based Mini-LLM** and token boundary alignment with Indonesian morphological and phonological rules.
 
 ---
 
