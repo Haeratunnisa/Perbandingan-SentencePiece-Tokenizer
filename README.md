@@ -2,7 +2,7 @@
 
 [![Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.17632%2Fxxxxxxxxxx.1-blue)](https://doi.org/10.17632/xxxxxxxxxx.1)
 
-Repositori ini berisi kode eksperimen dan model kosakata (*vocabulary*) untuk mengevaluasi kinerja tiga pendekatan tokenisasi subkata—**Byte-Pair Encoding (BPE)**, **Unigram Language Model**, dan **Syllabic-BPE**—pada teks medis kardiovaskular berbahasa Indonesia. Evaluasi dilakukan dari dua sisi: efektivitas pemodelan bahasa menggunakan **Mini-LLM berbasis GPT** serta kesesuaian batas token terhadap kaidah morfologi dan fonologi bahasa Indonesia.
+Repositori ini berisi kode eksperimen dan model kosakata (*vocabulary*) untuk mengevaluasi kinerja tiga pendekatan tokenisasi subkata—**Byte-Pair Encoding (BPE)**, **Unigram Language Model**, dan **Syllabic-based BPE**—pada teks medis kardiovaskular berbahasa Indonesia. Evaluasi dilakukan dari dua sisi: efektivitas pemodelan bahasa menggunakan **Mini-LLM berbasis GPT** serta kesesuaian batas token terhadap kaidah morfologi dan fonologi bahasa Indonesia.
 
 ---
 
@@ -28,7 +28,7 @@ Istilah medis dalam bahasa Indonesia memiliki karakteristik morfologis yang komp
 
 Korpus teks medis kardiovaskular berbahasa Indonesia (`kardiovaskular.txt`) tidak disertakan langsung di dalam repositori ini dan dipublikasikan secara terpisah melalui **Mendeley Data** untuk mendukung sitasi akademik serta reproduktibilitas penelitian:
 
-- **Akses Dataset:** [Korpus Teks Medis Kardiovaskular Berbahasa Indonesia — Mendeley Data](https://doi.org/10.17632/xxxxxxxxxx.1) *(ganti dengan tautan/DOI Mendeley Data Anda)*
+- **Akses Dataset:** [Korpus Teks Medis Kardiovaskular Berbahasa Indonesia — Mendeley Data](https://doi.org/10.17632/xxxxxxxxxx.1) *(link doi menyusul)*
 - **Cakupan Materi:** Epidemiologi, patofisiologi, gejala klinis, faktor risiko, dan tata laksana berbagai penyakit kardiovaskular (penyakit jantung koroner, infark miokard akut, aterosklerosis, hipertensi, strok iskemik & hemoragik, gagal jantung, kardiomiopati, fibrilasi atrium, endokarditis, serta penyakit arteri perifer).
 
 ---
