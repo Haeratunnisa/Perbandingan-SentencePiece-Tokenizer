@@ -1,8 +1,8 @@
 # Comparison of Subword Tokenization Algorithms (BPE, Unigram, and Syllabic-based BPE) in the Indonesian Cardiovascular Medical Domain
 
-[![Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.17632%2F452m2f3xps.2-blue)](https://doi.org/10.17632/452m2f3xps.2)
+[![Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.17632%2F452m2f3xps.1-blue)](https://doi.org/10.17632/452m2f3xps.1)
 
-Hairatunnisa (2026), “Indonesian Cardiovascular Medical Text Corpus”, Mendeley Data, V2, doi: [10.17632/452m2f3xps.2](https://doi.org/10.17632/452m2f3xps.2)
+Hairatunnisa (2026), “Indonesian Cardiovascular Medical Text Corpus”, Mendeley Data, V1, doi: [10.17632/452m2f3xps.1](https://doi.org/10.17632/452m2f3xps.1)
 
 This repository contains the experimental code and vocabulary models for evaluating the performance of three subword tokenization approaches **Byte-Pair Encoding (BPE)**, **Unigram Language Model**, and **Syllabic-based BPE** on Indonesian cardiovascular medical texts. The evaluation is conducted from two perspectives: language modeling effectiveness using a **GPT-based Mini-LLM** and token boundary alignment with Indonesian morphological and phonological rules.
 
@@ -25,7 +25,7 @@ Medical terminology in Indonesian exhibits complex morphological characteristics
 
 The Indonesian cardiovascular medical text corpus (`kardiovaskular.txt`) is not included directly in this repository and is published separately on **Mendeley Data** to support academic citation and research reproducibility:
 
-- **Dataset Access:** [Indonesian Cardiovascular Medical Text Corpus — Mendeley Data](https://doi.org/10.17632/xxxxxxxxxx.1) *(DOI link forthcoming)*
+- **Dataset Access:** [Indonesian Cardiovascular Medical Text Corpus — Mendeley Data](https://doi.org/10.17632/452m2f3xps.1) 
 - **Topic Coverage:** Epidemiology, pathophysiology, clinical symptoms, risk factors, and clinical management across major cardiovascular diseases (coronary heart disease, acute myocardial infarction, atherosclerosis, hypertension, ischemic and hemorrhagic stroke, heart failure, cardiomyopathy, atrial fibrillation, endocarditis, and peripheral artery disease).
 
 ---
