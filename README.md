@@ -20,7 +20,7 @@ This repository contains the experimental code and vocabulary models for evaluat
 Medical terminology in Indonesian exhibits complex morphological characteristics, combining Latin/Greek loanwords (such as *kardiovaskular*, *aterosklerosis*, and *infark miokard*) with productive Indonesian affixes (such as *penyumbatan*, *pembuluh*, and *komplikasinya*). The choice of tokenization algorithm strongly influences how language models represent these technical terms. This project compares how well standard BPE, Unigram, and syllabification-based BPE (Syllabic-based BPE) preserve the integrity of medical terms while maintaining training efficiency in a compact language model.
 
 ---
-
+<a id="-dataset"></a>
 ## 🗂️ Dataset
 
 The Indonesian cardiovascular medical text corpus (`kardiovaskular.txt`) is not included directly in this repository and is published separately on **Mendeley Data** to support academic citation and research reproducibility:
